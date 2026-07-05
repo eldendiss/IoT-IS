@@ -2970,6 +2970,7 @@ export interface components {
             isGlobal: boolean;
             enableMap: boolean;
             enableGrid: boolean;
+            enableGate: boolean;
             /** Format: int32 */
             gridRowSpan?: number | null;
             /** Format: int32 */
@@ -3033,6 +3034,7 @@ export interface components {
             deviceType: components["schemas"]["Fei.Is.Api.Data.Enums.DeviceType"];
             enableMap: boolean;
             enableGrid: boolean;
+            enableGate: boolean;
             /** Format: int32 */
             gridRowSpan?: number | null;
             /** Format: int32 */
@@ -3045,6 +3047,7 @@ export interface components {
             isGlobal: boolean;
             enableMap: boolean;
             enableGrid: boolean;
+            enableGate: boolean;
             /** Format: int32 */
             gridRowSpan?: number | null;
             /** Format: int32 */
@@ -3061,6 +3064,7 @@ export interface components {
             updatedAt: string;
             enableMap: boolean;
             enableGrid: boolean;
+            enableGate: boolean;
             /** Format: int32 */
             gridRowSpan?: number | null;
             /** Format: int32 */
@@ -3079,6 +3083,7 @@ export interface components {
             deviceType: components["schemas"]["Fei.Is.Api.Data.Enums.DeviceType"];
             enableMap: boolean;
             enableGrid: boolean;
+            enableGate: boolean;
             /** Format: int32 */
             gridRowSpan?: number | null;
             /** Format: int32 */
@@ -3098,6 +3103,7 @@ export interface components {
             updatedAt: string;
             enableMap: boolean;
             enableGrid: boolean;
+            enableGate: boolean;
             /** Format: int32 */
             gridRowSpan?: number | null;
             /** Format: int32 */
@@ -3208,6 +3214,7 @@ export interface components {
             deviceType: components["schemas"]["Fei.Is.Api.Data.Enums.DeviceType"];
             enableMap: boolean;
             enableGrid: boolean;
+            enableGate: boolean;
             /** Format: int32 */
             gridRowSpan?: number | null;
             /** Format: int32 */
@@ -4580,6 +4587,7 @@ export interface components {
             isGlobal: boolean;
             enableMap: boolean;
             enableGrid: boolean;
+            enableGate: boolean;
             /** Format: int32 */
             gridRowSpan?: number | null;
             /** Format: int32 */

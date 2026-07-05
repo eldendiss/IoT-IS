@@ -21,6 +21,7 @@ public static class CreateDeviceTemplate
         bool IsGlobal = false,
         bool EnableMap = false,
         bool EnableGrid = false,
+        bool EnableGate = false,
         int? GridRowSpan = null,
         int? GridColumnSpan = null
     );
@@ -75,6 +76,7 @@ public static class CreateDeviceTemplate
                 IsGlobal = message.User.IsAdmin() && message.Request.IsGlobal,
                 EnableMap = message.Request.EnableMap,
                 EnableGrid = message.Request.EnableGrid,
+                EnableGate = message.Request.EnableGate,
                 GridRowSpan = message.Request.EnableGrid ? message.Request.GridRowSpan : null,
                 GridColumnSpan = message.Request.EnableGrid ? message.Request.GridColumnSpan : null
             };

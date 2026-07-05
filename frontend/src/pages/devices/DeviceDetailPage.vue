@@ -63,6 +63,17 @@
         :icon="mdiViewGridOutline"
       />
       <q-btn
+        class="shadow bg-white col-12 col-md-auto"
+        :to="`/devices/${device.id}/gate`"
+        text-color="grey-color"
+        unelevated
+        no-caps
+        size="15px"
+        v-if="device.deviceTemplate?.enableGate"
+        label="Gate"
+        :icon="mdiRadioactive"
+      />
+      <q-btn
         v-if="!device.syncedFromEdge"
         class="shadow col-grow col-lg-auto device-edit-action"
         color="primary"
@@ -131,6 +142,7 @@ import {
   mdiListStatus,
   mdiMapMarker,
   mdiPencil,
+  mdiRadioactive,
   mdiTuneVariant,
   mdiViewGridOutline,
 } from '@quasar/extras/mdi-v7';

@@ -14,6 +14,7 @@ public class DeviceTemplate : BaseModel
     public EdgeNode? SyncedFromEdgeNode { get; set; }
     public bool EnableMap { get; set; }
     public bool EnableGrid { get; set; }
+    public bool EnableGate { get; set; }
     public ICollection<Sensor> Sensors { get; set; } = [];
     public ICollection<Command> Commands { get; set; } = [];
     public ICollection<Recipe> Recipes { get; set; } = [];

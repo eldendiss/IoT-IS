@@ -482,6 +482,9 @@ namespace Fei.Is.Api.Data.Migrations.AppDb
                     b.Property<int>("DeviceType")
                         .HasColumnType("integer");
 
+                    b.Property<bool>("EnableGate")
+                        .HasColumnType("boolean");
+
                     b.Property<bool>("EnableGrid")
                         .HasColumnType("boolean");
 

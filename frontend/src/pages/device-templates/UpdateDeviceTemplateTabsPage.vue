@@ -92,6 +92,7 @@ async function getDeviceTemplate() {
     isGlobal: data.isGlobal,
     enableMap: data.enableMap,
     enableGrid: data.enableGrid,
+    enableGate: data.enableGate,
     gridRowSpan: data.gridRowSpan,
     gridColumnSpan: data.gridColumnSpan,
   };

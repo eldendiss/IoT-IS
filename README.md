@@ -61,6 +61,10 @@ The backend is built using .NET Core 8.0 and uses Entity Framework (EF) Core for
    ```bash
    dotnet tool install --global dotnet-ef
    ```
+3. Restore Nuget packages:
+   ```bash
+   dotnet restore
+   ```
 3. Navigate to the backend API folder:
    ```bash
    cd ./backend/src/Api

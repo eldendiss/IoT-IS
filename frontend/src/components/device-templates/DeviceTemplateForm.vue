@@ -38,6 +38,9 @@
               <div class="col-12">
                 <q-toggle v-model="template.enableGrid" :label="t('device_template.enable_grid')" :disable="readOnly" />
               </div>
+              <div class="col-12">
+                <q-toggle v-model="template.enableGate" label="Enable gate" :disable="readOnly" />
+              </div>
 
               <q-input
                 v-if="template.enableGrid"
@@ -129,6 +132,7 @@ export type DeviceTemplateFormData = {
   isGlobal: boolean;
   enableMap: boolean;
   enableGrid: boolean;
+  enableGate: boolean;
   gridRowSpan: number | null;
   gridColumnSpan: number | null;
 };

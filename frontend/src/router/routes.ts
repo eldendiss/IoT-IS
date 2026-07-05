@@ -85,6 +85,10 @@ const routes: RouteRecordRaw[] = [
         path: '/devices/:id/grid',
         component: () => import('pages/devices/DeviceGridPage.vue'),
       },
+      {
+        path: '/devices/:id/gate',
+        component: () => import('pages/devices/DeviceGatePage.vue'),
+      },
 
       {
         path: '/device-templates',

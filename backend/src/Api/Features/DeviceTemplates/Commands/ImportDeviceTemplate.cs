@@ -56,7 +56,8 @@ public static class ImportDeviceTemplate
         bool EnableGrid = false,
         int? GridRowSpan = null,
         int? GridColumnSpan = null,
-        bool IsGlobal = false
+        bool IsGlobal = false,
+        bool EnableGate = false
     );
 
     public record Request(TemplateRequest TemplateData, string Version);
@@ -111,6 +112,7 @@ public static class ImportDeviceTemplate
                 IsGlobal = message.User.IsAdmin() && message.Request.TemplateData.IsGlobal,
                 EnableMap = message.Request.TemplateData.EnableMap,
                 EnableGrid = message.Request.TemplateData.EnableGrid,
+                EnableGate = message.Request.TemplateData.EnableGate,
                 GridRowSpan = message.Request.TemplateData.EnableGrid ? message.Request.TemplateData.GridRowSpan : null,
                 GridColumnSpan = message.Request.TemplateData.EnableGrid ? message.Request.TemplateData.GridColumnSpan : null,
             };

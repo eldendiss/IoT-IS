@@ -111,6 +111,7 @@ public static class GetDeviceById
                         device.DeviceTemplate.DeviceType,
                         device.DeviceTemplate.EnableMap,
                         device.DeviceTemplate.EnableGrid,
+                        device.DeviceTemplate.EnableGate,
                         device.DeviceTemplate.GridRowSpan,
                         device.DeviceTemplate.GridColumnSpan
                     )
@@ -141,6 +142,7 @@ public static class GetDeviceById
         DeviceType DeviceType,
         bool EnableMap,
         bool EnableGrid,
+        bool EnableGate,
         int? GridRowSpan = null,
         int? GridColumnSpan = null
     );

@@ -62,6 +62,7 @@ public sealed class SyncedTemplatePayload
     public bool IsGlobal { get; init; }
     public bool EnableMap { get; init; }
     public bool EnableGrid { get; init; }
+    public bool EnableGate { get; init; }
     public int? GridRowSpan { get; init; }
     public int? GridColumnSpan { get; init; }
     public string? OwnerEmail { get; init; }

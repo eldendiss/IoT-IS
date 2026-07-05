@@ -36,6 +36,7 @@ const templateData = ref<DeviceTemplateFormData>({
   isGlobal: false,
   enableMap: false,
   enableGrid: false,
+  enableGate: false,
   gridRowSpan: null,
   gridColumnSpan: null,
 });

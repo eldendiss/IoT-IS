@@ -146,7 +146,8 @@ public static class ExportDeviceTemplate
                 template.EnableGrid,
                 template.EnableGrid ? template.GridRowSpan : null,
                 template.EnableGrid ? template.GridColumnSpan : null,
-                template.IsGlobal
+                template.IsGlobal,
+                template.EnableGate
             );
 
             var response = new ImportDeviceTemplate.Request(templateData, "1.2");

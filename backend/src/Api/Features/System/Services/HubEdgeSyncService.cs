@@ -298,6 +298,7 @@ public class HubEdgeSyncService(AppDbContext appContext, RedisService redis, IHu
             template.IsGlobal = payload.IsGlobal;
             template.EnableMap = payload.EnableMap;
             template.EnableGrid = payload.EnableGrid;
+            template.EnableGate = payload.EnableGate;
             template.GridRowSpan = payload.EnableGrid ? payload.GridRowSpan : null;
             template.GridColumnSpan = payload.EnableGrid ? payload.GridColumnSpan : null;
             template.OwnerId = owner.Id;

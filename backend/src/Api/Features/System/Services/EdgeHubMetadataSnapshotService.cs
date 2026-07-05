@@ -125,6 +125,7 @@ public sealed class EdgeHubMetadataSnapshotService(AppDbContext appContext, Edge
             IsGlobal = template.IsGlobal,
             EnableMap = template.EnableMap,
             EnableGrid = template.EnableGrid,
+            EnableGate = template.EnableGate,
             GridRowSpan = template.EnableGrid ? template.GridRowSpan : null,
             GridColumnSpan = template.EnableGrid ? template.GridColumnSpan : null,
             OwnerEmail = template.Owner?.Email,

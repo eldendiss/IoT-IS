@@ -49,6 +49,7 @@ async function getDeviceTemplate() {
     isGlobal: data.isGlobal,
     enableMap: data.enableMap,
     enableGrid: data.enableGrid,
+    enableGate: data.enableGate,
     gridRowSpan: data.enableGrid ? data.gridRowSpan ?? 1 : null,
     gridColumnSpan: data.enableGrid ? data.gridColumnSpan ?? 1 : null,
   };
@@ -92,6 +93,7 @@ async function submitForm() {
     isGlobal: templateData.value.isGlobal,
     enableMap: templateData.value.enableMap,
     enableGrid: templateData.value.enableGrid,
+    enableGate: templateData.value.enableGate,
     gridRowSpan: templateData.value.enableGrid ? templateData.value.gridRowSpan : null,
     gridColumnSpan: templateData.value.enableGrid ? templateData.value.gridColumnSpan : null,
   };
